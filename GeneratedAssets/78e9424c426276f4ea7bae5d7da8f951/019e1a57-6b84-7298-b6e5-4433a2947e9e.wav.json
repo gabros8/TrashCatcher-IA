@@ -1,0 +1,15 @@
+{
+    "asset": "78e9424c426276f4ea7bae5d7da8f951",
+    "fileName": "019e1a57-6b84-7298-b6e5-4433a2947e9e.wav",
+    "prompt": "Sad arcade game over sound, defeat, low pitch, negative feedback",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}

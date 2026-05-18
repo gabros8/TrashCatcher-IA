@@ -1,0 +1,15 @@
+{
+    "asset": "972b78639b0e7c24087d8c6888d9f9be",
+    "fileName": "019e1a57-25c4-77a3-a699-baf632096d01.wav",
+    "prompt": "Light water splash, object hitting water surface, 2D arcade style, quick, bubbly",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}

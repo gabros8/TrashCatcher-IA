@@ -1,0 +1,15 @@
+{
+    "asset": "efd946ba1a601f441a7c1ef1aa10ef21",
+    "fileName": "019e1a57-24be-76ad-b5aa-47656ddcfea2.wav",
+    "prompt": "Mechanical grinding and processing sound, trash disposal, machine whirring, 2D arcade style",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}

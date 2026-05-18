@@ -1,0 +1,15 @@
+{
+    "asset": "21c793fc951f0b0458638b2cb7e49e28",
+    "fileName": "019e1a57-60b5-7225-b4e6-397bd3664e94.wav",
+    "prompt": "Triumphant arcade victory fanfare, positive, short, 8-bit or clean cartoon style",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}

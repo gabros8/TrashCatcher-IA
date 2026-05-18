@@ -1,0 +1,15 @@
+{
+    "asset": "7f47be7d2e995a0408ed092ff509ac63",
+    "fileName": "019e1a57-23f2-7124-be81-8355cd6886de.wav",
+    "prompt": "Low humming small boat motor engine loop, outboard motor, 2D arcade style, clean, constant speed",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}
